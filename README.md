@@ -53,6 +53,8 @@ All models are available on Hugging Face: [huggingface.co/deepseek-ai](https://h
 
 [🧙‍AutoDev](https://github.com/unit-mesh/auto-dev), an open-source JetBrains' IDE AI coding assistant. It provide Deepseek 6.7b finetune data tools by [Unit Eval](https://github.com/unit-mesh/unit-eval), related to AutoDev prompts' [datasets](https://huggingface.co/datasets/unit-mesh/unit-eval-completion) and [finetuned model](https://huggingface.co/unit-mesh/autodev-deepseek-6.7b-finetunes), and [API server example](https://github.com/unit-mesh/unit-eval/blob/master/finetunes/deepseek/api-server-python38.py)
 
+[codex go](https://github.com/chongyangzhang92-hub/codex-go), an open-source mobile coding and real-time voice agent for Android (plus iOS & HarmonyOS) that runs Codex CLI on-device and brings Skydive-grade background virtual-screen control to DeepSeek models (demonstrated live on DeepSeek V4.1 Flash 1214) without requiring an official ChatGPT login ([real-phone demo](https://solnext.app/media/v038/demo-v038-zero-chatgpt-skydive-deepseek-v41-flash.mp4)).
+
 ### APIs
 - [limcheekin/deepseek-coder-6.7B-instruct-GGUF](https://huggingface.co/spaces/limcheekin/deepseek-coder-6.7B-instruct-GGUF): limcheekin provides API for `deepseek-coder-6.7B-instruct-GGUF` model.
 
